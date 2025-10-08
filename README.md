@@ -26,7 +26,9 @@ Ensure you have Python 3.8+ installed on your system.
 1. **Clone the repository**
 ```bash
 git clone <url>
-cd ML_PROJECT
+cd ML_Mini_Project_AM284_AM282
+python install -r requiremnets.txt
+Run the Code.ipynb file
 ```
 
 2. **Create a virtual environment** (recommended)
